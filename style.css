@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    padding: 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 3rem;
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.5rem;
+}
+
+#firstsection {
+    width: 100%;
+    height: 50vh;
+    background-image: url(https://assets.nicepagecdn.com/11a8ddce/4015633/images/pexels-photo-1029615.jpeg);
+    background-size: 130%;
+    background-position: 100% 57.97%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+h1 {
+    color: white;
+    font-family: "Raleway" , sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    width: 60%;
+    text-align: center;
+}
+
+button {
+    background-color: transparent;
+    border: 4px solid white;
+    border-radius: 4rem;
+    padding: 1rem 3rem;
+    font-family: "Montserrat" , sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+}
+
+#secondsection {
+    width: 100%;
+    height: 70vh;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(242, 242, 242);
+}
+
+h2 {
+    font-family: "Raleway" , sans-serif;
+    font-size: 45px;
+    text-align: center;
+    font-weight: 400;
+    padding: 1rem 0;
+}
+
+h3 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    flex-direction: column;
+    background-color: white;
+    font-family: "Open Sans", sans-serif;
+    padding: 30px 10px;
+    border-radius: 50px;
+    text-align: center;
+    height: 300px;
+}
+
+.icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #399a9b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 40px;
+}
+
+.card h3 {
+    font-weight: 700;
+    font-size: 20px;   
+    font-family: "Raleway" , sans-serif;
+    height: 24px;
+    color:rgb(17, 17, 17);
+}
+
+.card p {
+    color:rgb(113, 193, 210);
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.card h4 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+    color: rgb(17, 17, 17);
+    display: inline;
+}
+
+.footer {
+    background-color:white;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 10% 100px;
+}
+
+.socialmedia-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #399a9b;
+    color: white;
+    margin: 0 auto 40px;
+    cursor: pointer;
+}
+
+.social {
+    width: 65;
+    height: 65;
+    color: white;
+    background-color: #55a58b;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.footer h2 {
+    font-family: "Raleway" , sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(17, 17, 17);
+    text-align: center;
+}
+
+.footer p {
+    color:rgb(17, 17, 17);
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+}
+
+.contact {
+    background-image: url(images/pexels-photo-325185.jpeg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-form {
+    width: 45%;
+    background-color: white;
+    border-radius: 50px;
+    padding: 30px;
+}
+
+.contact-form h2 {
+    font-family: "Ubuntu" , sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.input-group input {
+    height: 46px;
+}
+
+.input-groups {
+    display: flex;
+    gap: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    border-radius: 20px;    
+    background-color: #f2f2f2;
+    border: none;
+    padding: 10px 12px;
+    outline: none;
+}
+
+textarea {
+    height: 123px;
+}
+
+label {
+    margin-bottom: 2px;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.gallery-container .gallery-item img {
+    height: 120px;
+}
+
+.btn {
+    width: 50%;
+    background-color: #73c1d2;
+    color: #ffffff;
+    margin: auto;
+    padding: 10px 107px 10px 105px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+}
